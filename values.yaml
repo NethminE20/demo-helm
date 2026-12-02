@@ -1,10 +1,8 @@
 replicaCount: 1
-
 image:
-  repository: demo-app
-  tag: "v2.0.0"
+  repository: ghcr.io/nethmine20/demo-app
+  tag: "sha-a83709c"
   pullPolicy: IfNotPresent
-
 service:
   type: ClusterIP
   port: 80
