@@ -1,7 +1,7 @@
 replicaCount: 1
 image:
   repository: ghcr.io/nethmine20/demo-app
-  tag: "sha-a83709c"
+  tag: "sha-02d3981"
   pullPolicy: IfNotPresent
 service:
   type: ClusterIP
